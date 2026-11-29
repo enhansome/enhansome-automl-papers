@@ -620,7 +620,7 @@
             "open_issues": 107,
             "owner": "determined-ai",
             "repo": "determined",
-            "stars": 3245,
+            "stars": 3244,
             "topics": [
               "data-science",
               "deep-learning",
@@ -1001,7 +1001,7 @@
             "open_issues": 80,
             "owner": "mljar",
             "repo": "mljar-supervised",
-            "stars": 3307,
+            "stars": 3306,
             "topics": [
               "automated-machine-learning",
               "automl",
@@ -1264,7 +1264,7 @@
             "open_issues": 318,
             "owner": "scikit-optimize",
             "repo": "scikit-optimize",
-            "stars": 2828,
+            "stars": 2829,
             "topics": [
               "bayesian-optimization",
               "bayesopt",
@@ -1301,7 +1301,7 @@
             "open_issues": 318,
             "owner": "scikit-optimize",
             "repo": "scikit-optimize",
-            "stars": 2828,
+            "stars": 2829,
             "topics": [
               "bayesian-optimization",
               "bayesopt",
@@ -1404,7 +1404,7 @@
             "open_issues": 312,
             "owner": "EpistasisLab",
             "repo": "tpot",
-            "stars": 10063,
+            "stars": 10062,
             "topics": [
               "adsp",
               "ag066833",
@@ -1484,11 +1484,11 @@
             "id": 71932349,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:25:04Z",
-            "open_issues": 3889,
+            "last_commit": "2026-11-28T23:26:33Z",
+            "open_issues": 3897,
             "owner": "ray-project",
             "repo": "ray",
-            "stars": 44393,
+            "stars": 44399,
             "topics": [
               "data-science",
               "deep-learning",
@@ -1660,7 +1660,7 @@
             "open_issues": 23,
             "owner": "optuna",
             "repo": "optuna",
-            "stars": 15093,
+            "stars": 15100,
             "topics": [
               "distributed",
               "hyperparameter-optimization",
@@ -1676,7 +1676,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:56:34.810Z",
+    "last_updated": "2026-11-29T03:55:19.472Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of automated machine learning papers, articles, tutorials, slides and projects",
@@ -1688,7 +1688,7 @@
       "open_issues": 2,
       "owner": "hibayesian",
       "repo": "awesome-automl-papers",
-      "stars": 4166,
+      "stars": 4167,
       "topics": [
         "automated-feature-engineering",
         "automl",
